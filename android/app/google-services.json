@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "675641367754",
+    "project_id": "tavern-project-1",
+    "storage_bucket": "tavern-project-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:675641367754:android:82bc44ebdeb7a3e8d52833",
+        "android_client_info": {
+          "package_name": "com.tavern.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIggJ6rbozKA751SJzqhAogt-EDZ_OnM8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

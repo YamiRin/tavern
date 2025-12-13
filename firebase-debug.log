@@ -1,0 +1,767 @@
+[debug] [2025-12-12T20:38:54.095Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:38:54.119Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:38:54.120Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:38:54.121Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:38:54.122Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-12T20:38:54.130Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-12T20:38:54.131Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-12T20:38:54.139Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.140Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.140Z] > refreshing access token with scopes: []
+[debug] [2025-12-12T20:38:54.143Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-12T20:38:54.144Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.147Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.147Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.148Z] > refreshing access token with scopes: []
+[debug] [2025-12-12T20:38:54.148Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-12T20:38:54.148Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.151Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.151Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.151Z] > refreshing access token with scopes: []
+[debug] [2025-12-12T20:38:54.151Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-12T20:38:54.151Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.153Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.153Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.154Z] > refreshing access token with scopes: []
+[debug] [2025-12-12T20:38:54.154Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-12T20:38:54.154Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.156Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.156Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.156Z] > refreshing access token with scopes: []
+[debug] [2025-12-12T20:38:54.156Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-12T20:38:54.156Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.170Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.170Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.170Z] > refreshing access token with scopes: []
+[debug] [2025-12-12T20:38:54.170Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-12T20:38:54.170Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.172Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.172Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.172Z] > refreshing access token with scopes: []
+[debug] [2025-12-12T20:38:54.173Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-12T20:38:54.173Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.174Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-12T20:38:54.175Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-12T20:38:54.175Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-12T20:38:54.175Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.175Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.175Z] > refreshing access token with scopes: []
+[debug] [2025-12-12T20:38:54.176Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-12T20:38:54.176Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.178Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.178Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.178Z] > refreshing access token with scopes: []
+[debug] [2025-12-12T20:38:54.179Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-12T20:38:54.179Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.181Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.181Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.181Z] > refreshing access token with scopes: []
+[debug] [2025-12-12T20:38:54.181Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-12T20:38:54.181Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.183Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.183Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.183Z] > refreshing access token with scopes: []
+[debug] [2025-12-12T20:38:54.183Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-12T20:38:54.183Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.186Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.186Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.186Z] > refreshing access token with scopes: []
+[debug] [2025-12-12T20:38:54.186Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-12T20:38:54.186Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.194Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.194Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.194Z] > refreshing access token with scopes: []
+[debug] [2025-12-12T20:38:54.195Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-12T20:38:54.195Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.197Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.197Z] Checked if tokens are valid: false, expires at: 1765560457455
+[debug] [2025-12-12T20:38:54.197Z] > refreshing access token with scopes: []
+[debug] [2025-12-12T20:38:54.197Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-12T20:38:54.197Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.387Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-12T20:38:54.387Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.452Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com [none]
+[debug] [2025-12-12T20:38:54.452Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-12T20:38:54.455Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-12T20:38:54.455Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.505Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-12T20:38:54.506Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-12T20:38:54.543Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-12T20:38:54.544Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.584Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com [none]
+[debug] [2025-12-12T20:38:54.585Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-12T20:38:54.590Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-12T20:38:54.590Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.631Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-12T20:38:54.631Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-12T20:38:54.634Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-12T20:38:54.634Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.686Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com [none]
+[debug] [2025-12-12T20:38:54.687Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-12T20:38:54.698Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-12T20:38:54.698Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.727Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-12T20:38:54.727Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-12T20:38:54.739Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-12T20:38:54.739Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.746Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firestore.googleapis.com [none]
+[debug] [2025-12-12T20:38:54.746Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firestore.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-12T20:38:54.749Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-12T20:38:54.749Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.771Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com [none]
+[debug] [2025-12-12T20:38:54.771Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-12T20:38:54.773Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-12T20:38:54.773Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.792Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com [none]
+[debug] [2025-12-12T20:38:54.792Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-12T20:38:54.824Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-12T20:38:54.825Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.864Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-12T20:38:54.864Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-12T20:38:54.884Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-12T20:38:54.884Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.942Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com [none]
+[debug] [2025-12-12T20:38:54.942Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-12T20:38:54.959Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-12T20:38:54.959Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:54.975Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-12T20:38:54.975Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-12T20:38:54.979Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-12T20:38:54.979Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:55.012Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firestore.googleapis.com [none]
+[debug] [2025-12-12T20:38:55.013Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firestore.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-12T20:38:55.016Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-12T20:38:55.016Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-12T20:38:55.048Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-12T20:38:55.048Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-12T20:38:55.543Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-12-12T20:38:55.544Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-12-12T20:38:55.565Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com 200
+[debug] [2025-12-12T20:38:55.565Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com [omitted]
+[debug] [2025-12-12T20:38:55.821Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-12-12T20:38:55.821Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-12-12T20:38:55.838Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firestore.googleapis.com 200
+[debug] [2025-12-12T20:38:55.838Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firestore.googleapis.com [omitted]
+[debug] [2025-12-12T20:38:55.874Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com 200
+[debug] [2025-12-12T20:38:55.875Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com [omitted]
+[debug] [2025-12-12T20:38:55.882Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com 200
+[debug] [2025-12-12T20:38:55.882Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com [omitted]
+[debug] [2025-12-12T20:38:55.884Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com 403
+[debug] [2025-12-12T20:38:55.884Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com [omitted]
+[debug] [2025-12-12T20:38:55.894Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com 200
+[debug] [2025-12-12T20:38:55.894Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-12T20:38:55.906Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com 200
+[debug] [2025-12-12T20:38:55.906Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com [omitted]
+[debug] [2025-12-12T20:38:55.966Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-12-12T20:38:55.967Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-12-12T20:38:56.012Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com 403
+[debug] [2025-12-12T20:38:56.012Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com [omitted]
+[debug] [2025-12-12T20:38:56.060Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-12-12T20:38:56.060Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-12-12T20:38:56.087Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com 200
+[debug] [2025-12-12T20:38:56.088Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-12T20:38:56.102Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firestore.googleapis.com 200
+[debug] [2025-12-12T20:38:56.102Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firestore.googleapis.com [omitted]
+[debug] [2025-12-12T20:38:56.111Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:38:56.117Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:38:56.118Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:38:56.119Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-12T20:38:56.119Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-12T20:38:56.119Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-12T20:38:56.120Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:38:56.121Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-12T20:38:56.121Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-12T20:38:56.131Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:38:56.136Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:38:56.140Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:38:56.141Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:38:56.142Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-12T20:38:56.142Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-12T20:38:56.142Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-12T20:38:56.142Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:38:56.143Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-12T20:38:56.143Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-12T20:38:56.159Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:38:56.160Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:38:56.160Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-12T20:38:56.161Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-12T20:38:56.161Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-12T20:38:56.165Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:38:56.166Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-12T20:38:56.166Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-12T20:39:02.232Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:39:02.262Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:39:02.267Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:39:02.268Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-12T20:39:02.268Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-12T20:39:02.268Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-12T20:39:02.275Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:39:02.276Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-12T20:39:02.276Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-12T20:39:02.296Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:39:02.301Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:39:02.310Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:39:02.312Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:39:02.313Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-12T20:39:02.313Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-12T20:39:02.313Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-12T20:39:02.313Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:39:02.314Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-12T20:39:02.314Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-12T20:39:02.331Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:39:02.332Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:39:02.332Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-12T20:39:02.332Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-12T20:39:02.332Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-12T20:39:02.333Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-12T20:39:02.333Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-12T20:39:02.333Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T12:28:49.977Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T12:28:49.983Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T12:28:49.985Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T12:28:49.986Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T12:28:49.988Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T12:28:49.989Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T12:28:49.989Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-13T12:28:49.995Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:49.996Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:49.996Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T12:28:49.999Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T12:28:49.999Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.002Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.002Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.002Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T12:28:50.003Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T12:28:50.003Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.005Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.005Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.006Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T12:28:50.006Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T12:28:50.006Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.008Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.008Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.008Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T12:28:50.009Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T12:28:50.009Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.023Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.023Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.023Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T12:28:50.023Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T12:28:50.024Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.026Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.026Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.026Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T12:28:50.026Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T12:28:50.027Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.028Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T12:28:50.029Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T12:28:50.029Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-13T12:28:50.030Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.030Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.030Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T12:28:50.030Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T12:28:50.030Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.032Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.032Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.032Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T12:28:50.033Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T12:28:50.033Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.035Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.035Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.035Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T12:28:50.035Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T12:28:50.036Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.037Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.037Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.037Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T12:28:50.038Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T12:28:50.038Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.042Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.042Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.042Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T12:28:50.042Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T12:28:50.042Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.045Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.045Z] Checked if tokens are valid: false, expires at: 1765575534016
+[debug] [2025-12-13T12:28:50.045Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T12:28:50.045Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T12:28:50.045Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.166Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T12:28:50.167Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.182Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com [none]
+[debug] [2025-12-13T12:28:50.182Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T12:28:50.188Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T12:28:50.188Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.197Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-13T12:28:50.197Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T12:28:50.226Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T12:28:50.227Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.239Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-13T12:28:50.240Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T12:28:50.254Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T12:28:50.255Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.266Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com [none]
+[debug] [2025-12-13T12:28:50.266Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T12:28:50.277Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T12:28:50.277Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.286Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com [none]
+[debug] [2025-12-13T12:28:50.286Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T12:28:50.288Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T12:28:50.288Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.301Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-13T12:28:50.301Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T12:28:50.333Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T12:28:50.333Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.344Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com [none]
+[debug] [2025-12-13T12:28:50.344Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T12:28:50.355Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T12:28:50.355Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.366Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-13T12:28:50.366Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T12:28:50.369Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T12:28:50.369Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.379Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com [none]
+[debug] [2025-12-13T12:28:50.379Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T12:28:50.381Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T12:28:50.381Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.390Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-13T12:28:50.390Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T12:28:50.399Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T12:28:50.400Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.413Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-13T12:28:50.413Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T12:28:50.422Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T12:28:50.423Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T12:28:50.432Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com [none]
+[debug] [2025-12-13T12:28:50.432Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T12:28:51.178Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com 403
+[debug] [2025-12-13T12:28:51.178Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com [omitted]
+[debug] [2025-12-13T12:28:51.364Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-12-13T12:28:51.365Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-12-13T12:28:51.369Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com 403
+[debug] [2025-12-13T12:28:51.369Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-13T12:28:51.386Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com 403
+[debug] [2025-12-13T12:28:51.386Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com [omitted]
+[debug] [2025-12-13T12:28:51.457Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com 403
+[debug] [2025-12-13T12:28:51.457Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com [omitted]
+[debug] [2025-12-13T12:28:51.461Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com 403
+[debug] [2025-12-13T12:28:51.461Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com [omitted]
+[debug] [2025-12-13T12:28:51.463Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-12-13T12:28:51.464Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-12-13T12:28:51.550Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-12-13T12:28:51.550Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-12-13T12:28:51.559Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com 403
+[debug] [2025-12-13T12:28:51.559Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-13T12:28:51.560Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com 403
+[debug] [2025-12-13T12:28:51.560Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com [omitted]
+[debug] [2025-12-13T12:28:51.564Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com 403
+[debug] [2025-12-13T12:28:51.564Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com [omitted]
+[debug] [2025-12-13T12:28:51.567Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-12-13T12:28:51.567Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-12-13T12:28:51.569Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T12:28:51.576Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T12:28:51.577Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T12:28:51.578Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T12:28:51.578Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T12:28:51.579Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-13T12:28:51.580Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T12:28:51.580Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T12:28:51.580Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T12:28:51.590Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T12:28:51.595Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T12:28:51.599Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T12:28:51.600Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T12:28:51.601Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T12:28:51.601Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T12:28:51.601Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-13T12:28:51.602Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T12:28:51.602Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T12:28:51.603Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T12:28:51.617Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T12:28:51.619Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T12:28:51.620Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T12:28:51.620Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T12:28:51.621Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-13T12:28:51.622Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T12:28:51.624Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T12:28:51.624Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T15:53:28.931Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T15:53:28.936Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T15:53:28.937Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T15:53:28.938Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T15:53:28.939Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T15:53:28.939Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T15:53:28.940Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-13T15:53:28.946Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.946Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.947Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T15:53:28.949Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T15:53:28.950Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:28.953Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.953Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.954Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T15:53:28.954Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T15:53:28.954Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:28.957Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.957Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.957Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T15:53:28.957Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T15:53:28.957Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:28.959Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.959Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.959Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T15:53:28.960Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T15:53:28.960Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:28.970Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.970Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.970Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T15:53:28.970Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T15:53:28.970Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:28.972Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.972Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.972Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T15:53:28.972Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T15:53:28.972Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:28.973Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T15:53:28.973Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T15:53:28.974Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-13T15:53:28.974Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.974Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.974Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T15:53:28.974Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T15:53:28.974Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:28.975Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.976Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.976Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T15:53:28.976Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T15:53:28.976Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:28.978Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.978Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.978Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T15:53:28.978Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T15:53:28.978Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:28.979Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.979Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.979Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T15:53:28.980Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T15:53:28.980Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:28.983Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.983Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.983Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T15:53:28.983Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T15:53:28.983Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:28.985Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.985Z] Checked if tokens are valid: false, expires at: 1765632529423
+[debug] [2025-12-13T15:53:28.985Z] > refreshing access token with scopes: []
+[debug] [2025-12-13T15:53:28.985Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-13T15:53:28.985Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:29.080Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T15:53:29.080Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:29.090Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-13T15:53:29.090Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T15:53:29.095Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T15:53:29.095Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:29.101Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-13T15:53:29.101Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T15:53:29.104Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T15:53:29.105Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:29.111Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com [none]
+[debug] [2025-12-13T15:53:29.111Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T15:53:29.118Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T15:53:29.118Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:29.125Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-13T15:53:29.126Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T15:53:29.131Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T15:53:29.131Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:29.138Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com [none]
+[debug] [2025-12-13T15:53:29.138Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T15:53:29.152Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T15:53:29.152Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:29.159Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com [none]
+[debug] [2025-12-13T15:53:29.159Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T15:53:29.161Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T15:53:29.161Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:29.167Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-13T15:53:29.168Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T15:53:29.190Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T15:53:29.191Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:29.197Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-13T15:53:29.198Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T15:53:29.199Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T15:53:29.200Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:29.206Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com [none]
+[debug] [2025-12-13T15:53:29.206Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T15:53:29.222Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T15:53:29.222Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:29.229Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com [none]
+[debug] [2025-12-13T15:53:29.229Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T15:53:29.252Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T15:53:29.252Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:29.263Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com [none]
+[debug] [2025-12-13T15:53:29.263Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T15:53:29.265Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-13T15:53:29.266Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-13T15:53:29.282Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-13T15:53:29.282Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T15:53:30.180Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com 403
+[debug] [2025-12-13T15:53:30.180Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com [omitted]
+[debug] [2025-12-13T15:53:30.247Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com 403
+[debug] [2025-12-13T15:53:30.247Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com [omitted]
+[debug] [2025-12-13T15:53:30.262Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com 403
+[debug] [2025-12-13T15:53:30.263Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-13T15:53:30.265Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-12-13T15:53:30.266Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-12-13T15:53:30.266Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com 403
+[debug] [2025-12-13T15:53:30.266Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com [omitted]
+[debug] [2025-12-13T15:53:30.267Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com 403
+[debug] [2025-12-13T15:53:30.267Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com [omitted]
+[debug] [2025-12-13T15:53:30.268Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-12-13T15:53:30.268Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-12-13T15:53:30.268Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T15:53:30.272Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T15:53:30.274Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T15:53:30.275Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T15:53:30.275Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T15:53:30.275Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-13T15:53:30.276Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T15:53:30.277Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T15:53:30.277Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T15:53:30.283Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T15:53:30.287Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T15:53:30.290Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T15:53:30.291Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T15:53:30.292Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T15:53:30.292Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T15:53:30.292Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-13T15:53:30.293Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T15:53:30.293Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T15:53:30.293Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T15:53:30.304Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T15:53:30.305Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T15:53:30.306Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T15:53:30.306Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T15:53:30.306Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-13T15:53:30.307Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T15:53:30.308Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T15:53:30.308Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T15:53:30.367Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-12-13T15:53:30.367Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-12-13T15:53:30.373Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com 403
+[debug] [2025-12-13T15:53:30.373Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com [omitted]
+[debug] [2025-12-13T15:53:30.378Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com 403
+[debug] [2025-12-13T15:53:30.378Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com [omitted]
+[debug] [2025-12-13T15:53:30.379Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com 403
+[debug] [2025-12-13T15:53:30.379Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-13T15:53:30.454Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-12-13T15:53:30.454Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-12-13T16:24:41.055Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:24:41.061Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:24:41.062Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:24:41.064Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:24:41.065Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T16:24:41.066Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T16:24:41.067Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-13T16:24:41.073Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.074Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.074Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.075Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.075Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.075Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.076Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.076Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.085Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.085Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.085Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.085Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.085Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T16:24:41.086Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T16:24:41.086Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-13T16:24:41.086Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.086Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.087Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.087Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.087Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.087Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.087Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.087Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.089Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.089Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.090Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.090Z] Checked if tokens are valid: true, expires at: 1765644808266
+[debug] [2025-12-13T16:24:41.091Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com [none]
+[debug] [2025-12-13T16:24:41.091Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T16:24:41.093Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-13T16:24:41.093Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T16:24:41.094Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com [none]
+[debug] [2025-12-13T16:24:41.095Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T16:24:41.096Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-13T16:24:41.096Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T16:24:41.097Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-13T16:24:41.097Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T16:24:41.098Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com [none]
+[debug] [2025-12-13T16:24:41.098Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T16:24:41.099Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com [none]
+[debug] [2025-12-13T16:24:41.100Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T16:24:41.101Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-13T16:24:41.101Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T16:24:41.102Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com [none]
+[debug] [2025-12-13T16:24:41.102Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T16:24:41.103Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-13T16:24:41.103Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T16:24:41.105Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-13T16:24:41.105Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T16:24:41.106Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com [none]
+[debug] [2025-12-13T16:24:41.106Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com x-goog-quota-user=projects/fir-demo-project
+[debug] [2025-12-13T16:24:41.461Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com 403
+[debug] [2025-12-13T16:24:41.461Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-13T16:24:42.115Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com 403
+[debug] [2025-12-13T16:24:42.115Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com [omitted]
+[debug] [2025-12-13T16:24:42.149Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com 403
+[debug] [2025-12-13T16:24:42.149Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseio.com [omitted]
+[debug] [2025-12-13T16:24:42.263Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-12-13T16:24:42.263Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-12-13T16:24:42.266Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com 403
+[debug] [2025-12-13T16:24:42.267Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-13T16:24:42.269Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com 403
+[debug] [2025-12-13T16:24:42.269Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com [omitted]
+[debug] [2025-12-13T16:24:42.270Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com 403
+[debug] [2025-12-13T16:24:42.270Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/storage.googleapis.com [omitted]
+[debug] [2025-12-13T16:24:42.271Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-12-13T16:24:42.271Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-12-13T16:24:42.272Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com 403
+[debug] [2025-12-13T16:24:42.272Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com [omitted]
+[debug] [2025-12-13T16:24:42.272Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-12-13T16:24:42.272Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-12-13T16:24:42.274Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com 403
+[debug] [2025-12-13T16:24:42.274Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/fcm.googleapis.com [omitted]
+[debug] [2025-12-13T16:24:42.277Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-12-13T16:24:42.277Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/fir-demo-project/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-12-13T16:24:42.278Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:24:42.283Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:24:42.284Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:24:42.285Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T16:24:42.285Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T16:24:42.285Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-13T16:24:42.286Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:24:42.287Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T16:24:42.287Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T16:24:42.298Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:24:42.304Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:24:42.307Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:24:42.308Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:24:42.309Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T16:24:42.309Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T16:24:42.309Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-13T16:24:42.310Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:24:42.310Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T16:24:42.310Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T16:24:42.321Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:24:42.323Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:24:42.324Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T16:24:42.324Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T16:24:42.324Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-13T16:24:42.326Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:24:42.326Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T16:24:42.327Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T16:25:20.354Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:25:20.355Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:25:20.381Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:25:20.382Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:25:20.383Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T16:25:20.383Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T16:25:20.383Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-13T16:25:20.384Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:25:20.385Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T16:25:20.385Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T16:25:20.388Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:25:20.389Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:25:20.390Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T16:25:20.390Z] > authorizing via signed-in user (harryarnold12@gmail.com)
+[debug] [2025-12-13T16:25:20.390Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[debug] [2025-12-13T16:25:20.391Z] Object "" in "firebase.json" has unknown property: {"additionalProperty":"flutter"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-13T16:25:20.391Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-13T16:25:20.391Z] > authorizing via signed-in user (harryarnold12@gmail.com)
